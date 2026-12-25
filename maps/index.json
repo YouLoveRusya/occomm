@@ -2,6 +2,8 @@
  "schema": 1,
  "updated": "2026-12-25",
  "signed": false,
+ "app": {},
+ "firmware": [],
  "maps": [
   {
    "file": "E-Modem_v26.12.1.gcm",
