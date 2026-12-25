@@ -1,22 +1,178 @@
 {
  "schema": 1,
- "serial": 1,
+ "serial": 3,
  "updated": "2026-12-25",
  "app": {
-  "version": "0.8.9",
-  "code": 17,
+  "version": "0.8.10",
+  "code": 18,
   "minSdk": 24,
   "date": "2026-12-25",
   "changes": [
-   "Приложение само находит новые версии и ставит их с вашего согласия.",
-   "Библиотека карт: нужная скачивается одним нажатием.",
-   "Карту из библиотеки можно обновить и вернуть прежнюю."
+   "В «Меню» видна версия ПО прибора и есть ли новее в библиотеке. Пока это работает для Е-Модема и датчиков вибрации.",
+   "Перед прошивкой из библиотеки приложение сверяет прибор, а после ждёт новую версию.",
+   "Опрос стал ровнее: параметры, которые читаются вместе, больше не расходятся на лишние запросы."
   ],
-  "file": "OCComm-0.8.9.apk",
-  "size": 2150389,
-  "sha256": "cc3d8b832819cb7e6d27f102837f702d4cda6e9b2290e80268937ab4e8aa3968"
+  "file": "OCComm-0.8.10.apk",
+  "size": 2150421,
+  "sha256": "99629f46480d1a58f550ff87e0c878f28e8a85ed94ceb97fbd0d06560d2f1f51"
  },
- "firmware": [],
+ "devices": [
+  {
+   "id": "e-modem",
+   "name": "Е-Модем",
+   "version": {
+    "function": 4,
+    "address": 5,
+    "words": 2
+   },
+   "deviceId": {
+    "function": 4,
+    "address": 1
+   },
+   "revision": {
+    "function": 4,
+    "address": 2
+   },
+   "marks": [
+    {
+     "function": 4,
+     "address": 1,
+     "text": "ID модуля"
+    },
+    {
+     "function": 4,
+     "address": 2,
+     "text": "исполнение"
+    },
+    {
+     "function": 4,
+     "address": 5,
+     "text": "Версия ПО Е-Модема"
+    }
+   ],
+   "demo": {
+    "version": 26121,
+    "deviceId": 9001,
+    "revision": 1
+   }
+  },
+  {
+   "id": "vibro",
+   "name": "Датчик вибрации",
+   "version": {
+    "function": 4,
+    "address": 5
+   },
+   "deviceId": {
+    "function": 4,
+    "address": 1
+   },
+   "marks": [
+    {
+     "function": 4,
+     "address": 1,
+     "text": "Тип устройства"
+    },
+    {
+     "function": 4,
+     "address": 5,
+     "text": "Версия ПО"
+    },
+    {
+     "function": 4,
+     "address": 42,
+     "text": "Радиальная RMS"
+    }
+   ]
+  },
+  {
+   "id": "vibro-bp28",
+   "name": "Датчик вибрации БП-28",
+   "version": {
+    "function": 4,
+    "address": 5
+   },
+   "deviceId": {
+    "function": 4,
+    "address": 1
+   },
+   "revision": {
+    "function": 4,
+    "address": 2
+   },
+   "marks": [
+    {
+     "function": 4,
+     "address": 1,
+     "text": "Идентификатор устройства"
+    },
+    {
+     "function": 4,
+     "address": 2,
+     "text": "исполнение"
+    },
+    {
+     "function": 4,
+     "address": 5,
+     "text": "Версия ПО"
+    },
+    {
+     "function": 4,
+     "address": 32,
+     "text": "Вибрация X"
+    }
+   ]
+  },
+  {
+   "id": "rm",
+   "name": "RM20/RM50",
+   "version": {
+    "function": 4,
+    "address": 5
+   },
+   "marks": [
+    {
+     "function": 4,
+     "address": 1,
+     "text": "Идентификатор устройства"
+    },
+    {
+     "function": 4,
+     "address": 5,
+     "text": "Версия ПО"
+    },
+    {
+     "function": 4,
+     "address": 32,
+     "text": "Мгновенный расход"
+    }
+   ]
+  }
+ ],
+ "firmware": [
+  {
+   "device": "e-modem",
+   "file": "test-26.12.2.ubt-test",
+   "version": 26122,
+   "date": "2026-12-25",
+   "manufacturer": 0,
+   "type": 4,
+   "deviceIds": [
+    9001
+   ],
+   "revisions": [
+    1
+   ],
+   "from": 26100,
+   "changes": [
+    "УЧЕБНЫЙ ФАЙЛ, НЕ ПРОШИВКА. Программы внутри нет.",
+    "Нужен, чтобы проверить обновление на имитации Е-Модема. На настоящий прибор не передаётся."
+   ],
+   "test": true,
+   "size": 65568,
+   "sha256": "3856ad1bc9478ee00f963cf9f999f7bf2f216a140b88182bd7890e7d485de5ea"
+  }
+ ],
  "maps": [
   {
    "file": "E-Modem_v26.12.1.gcm",

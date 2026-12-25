@@ -42,7 +42,14 @@ app = json.loads(release.read_text("utf-8")) if release.exists() else {}
 if app:
     app.update(facts(root / "apk" / app["file"]))
 
-new = {"schema": 1, "serial": old.get("serial", 0), "updated": old["updated"], "app": app, "firmware": old.get("firmware", []), "maps": maps}
+firmware = []
+for f in old.get("firmware", []):
+    path = root / "firmware" / f["file"]
+    if not path.is_file():
+        sys.exit("Нет файла прошивки " + f["file"])
+    firmware.append({**f, **facts(path)})
+
+new = {"schema": 1, "serial": old.get("serial", 0), "updated": old["updated"], "app": app, "devices": old.get("devices", []), "firmware": firmware, "maps": maps}
 same = {k: v for k, v in old.items() if k != "signed"} == new
 if same and signed.exists() and signed.read_bytes().split(b"\n", 1)[1] == index.read_bytes():
     print("Список не изменился")
