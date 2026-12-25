@@ -1,0 +1,238 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<RegisterMap>
+  <Version>6</Version>
+  <Language>ru</Language>
+  <Devices>
+    <Device>
+      <Id>bb218b32d1205b0a9404899d9773fae9</Id>
+      <Name>Quartz DD UART</Name>
+      <Port>COM1</Port>
+      <BaudRate>57600</BaudRate>
+      <DataBits>8</DataBits>
+      <Parity>None</Parity>
+      <StopBits>One</StopBits>
+      <Slave>4</Slave>
+      <Timeout>300</Timeout>
+      <Interval>300</Interval>
+      <Enabled>true</Enabled>
+      <Registers>
+        <Register>
+          <Id>3d71e2d1933f55f588d2c5fd2c338f08</Id>
+          <Name>Давление</Name>
+          <Enabled>true</Enabled>
+          <Address>0</Address>
+          <Function>4</Function>
+          <Format>swfloat</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes>Младшее слово первым</Notes>
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>5cdc51ef2a035c649323c0393f3405dd</Id>
+          <Name>Температура</Name>
+          <Enabled>true</Enabled>
+          <Address>2</Address>
+          <Function>4</Function>
+          <Format>swfloat</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes>Младшее слово первым</Notes>
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>1728c157639359168a8aa834d3ca205a</Id>
+          <Name>ID</Name>
+          <Enabled>true</Enabled>
+          <Address>0</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>3b38288318af5529bcc61831d77acfb0</Id>
+          <Name>S№</Name>
+          <Enabled>true</Enabled>
+          <Address>1</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>885e5726db5c594092619e329d7e015c</Id>
+          <Name>T изм. давления</Name>
+          <Enabled>true</Enabled>
+          <Address>3</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>c2accec104835c509349259970296ec2</Id>
+          <Name>T изм. температуры</Name>
+          <Enabled>true</Enabled>
+          <Address>4</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>a1b94eb3aef6512a8f2932ad364496eb</Id>
+          <Name>Ед. изм. давления(старый)</Name>
+          <Enabled>true</Enabled>
+          <Address>5</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>b31eb6440ed05110b2cf0e686e3e54df</Id>
+          <Name>Адрес Modbus</Name>
+          <Enabled>true</Enabled>
+          <Address>52</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>8238d2359efb5b9c8ca0c8c82b118dbc</Id>
+          <Name>Скорость обмена</Name>
+          <Enabled>true</Enabled>
+          <Address>53</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>800ce5eff0cf5e12bc6e4508c1c33e2c</Id>
+          <Name>Т авт. отправки, мс</Name>
+          <Enabled>true</Enabled>
+          <Address>54</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>e2d663fe34f9552c91ca82e47267c0f1</Id>
+          <Name>Изменение настроек</Name>
+          <Enabled>false</Enabled>
+          <Address>3</Address>
+          <Function>1</Function>
+          <Format>uint</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Command</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>9008701766e957208ea656896d5baa5e</Id>
+          <Name>Запись настроек</Name>
+          <Enabled>false</Enabled>
+          <Address>2</Address>
+          <Function>1</Function>
+          <Format>uint</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Command</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>fae69ebf4cf751c6be732b5f0c646a6d</Id>
+          <Name>Адрес</Name>
+          <Enabled>true</Enabled>
+          <Address>32</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>12ed748e17425458b6f9a2369effc634</Id>
+          <Name>запись настроек20</Name>
+          <Enabled>false</Enabled>
+          <Address>32</Address>
+          <Function>1</Function>
+          <Format>uint</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Command</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>6d6fc08c03d8574e927c2dd30d1dd2a0</Id>
+          <Name>ЕдДавления</Name>
+          <Enabled>false</Enabled>
+          <Address>50</Address>
+          <Function>3</Function>
+          <Format>uint32</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>e9c16fd37c2e5dbf92e3d18b7b38b3c8</Id>
+          <Name>опорная частота</Name>
+          <Enabled>true</Enabled>
+          <Address>496</Address>
+          <Function>3</Function>
+          <Format>uint32</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>fe0b635539b85c96837716a78cef2200</Id>
+          <Name>Напряжение питания</Name>
+          <Enabled>true</Enabled>
+          <Address>34</Address>
+          <Function>4</Function>
+          <Format>swfloat</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes>Младшее слово первым</Notes>
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>14692a89dabe50c9b3399ebad563cf02</Id>
+          <Name>температура процссора</Name>
+          <Enabled>true</Enabled>
+          <Address>32</Address>
+          <Function>4</Function>
+          <Format>swfloat</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes>Младшее слово первым</Notes>
+          <SourceDefinition />
+        </Register>
+      </Registers>
+    </Device>
+  </Devices>
+</RegisterMap>

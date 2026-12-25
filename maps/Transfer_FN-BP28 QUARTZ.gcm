@@ -1,0 +1,859 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<RegisterMap>
+  <Version>3</Version>
+  <Language>ru</Language>
+  <Csv>
+    <Separator>Semicolon</Separator>
+    <PeriodMilliseconds>0</PeriodMilliseconds>
+  </Csv>
+  <Chronology>
+    <Mode>Periodic</Mode>
+    <PeriodMilliseconds>3000</PeriodMilliseconds>
+    <OnlyChanges>false</OnlyChanges>
+  </Chronology>
+  <Charts>
+    <Mode>Lines</Mode>
+    <SeparateScales>false</SeparateScales>
+    <WindowSeconds>300</WindowSeconds>
+    <PointLimit>600</PointLimit>
+    <AutoScale>true</AutoScale>
+    <Minimum>0</Minimum>
+    <Maximum>100</Maximum>
+    <Grid>true</Grid>
+    <Legend>true</Legend>
+    <LineWidth>2</LineWidth>
+  </Charts>
+  <Devices>
+    <Device>
+      <Id>27e1fb1dbd384db2b1873c75a45f453a</Id>
+      <Name>Transfer_FN-BP28 QUARTZ</Name>
+      <Port>COM1</Port>
+      <BaudRate>19200</BaudRate>
+      <DataBits>8</DataBits>
+      <Parity>None</Parity>
+      <StopBits>One</StopBits>
+      <Handshake>None</Handshake>
+      <RtsEnable>false</RtsEnable>
+      <DtrEnable>false</DtrEnable>
+      <Slave>68</Slave>
+      <Timeout>250</Timeout>
+      <Interval>2000</Interval>
+      <Enabled>true</Enabled>
+      <Highlight>-3380</Highlight>
+      <Registers>
+        <Register>
+          <Id>683b0a04de894c78b79756c9798f7911</Id>
+          <Name>Давление 1</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>true</ReadOnly>
+          <Interval>3000</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>8992</Address>
+          <Function>4</Function>
+          <Format>swuint32</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>32</BitCount>
+          <Notes />
+          <Decimals>7</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit>МПа</Unit>
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>73fe27de5013487e9a662a33863952e0</Id>
+          <Name>Давление 2</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>true</ReadOnly>
+          <Interval>3000</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>8994</Address>
+          <Function>4</Function>
+          <Format>swuint32</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>32</BitCount>
+          <Notes />
+          <Decimals>7</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit>МПа</Unit>
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>a51f5a0a36f542aab64dc28f1f4d9e69</Id>
+          <Name>Температура 1</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>true</ReadOnly>
+          <Interval>3000</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>8996</Address>
+          <Function>4</Function>
+          <Format>swuint32</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>32</BitCount>
+          <Notes />
+          <Decimals>6</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit>гр.С</Unit>
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>5c8fd90a7a334d6f84880108db3fb4f0</Id>
+          <Name>Температура 2</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>true</ReadOnly>
+          <Interval>3000</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>8998</Address>
+          <Function>4</Function>
+          <Format>swuint32</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>32</BitCount>
+          <Notes />
+          <Decimals>6</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit>гр.С</Unit>
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>299267d1ef0e4568a4badbfab121ad44</Id>
+          <Name>─</Name>
+          <Separator>true</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>true</ReadOnly>
+          <Interval>0</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>0</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>0</BitCount>
+          <Notes />
+          <Decimals>0</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>84ef525c4d654d99a94973c962adffb1</Id>
+          <Name>Давление затруб, МПа</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>true</ReadOnly>
+          <Interval>0</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>9120</Address>
+          <Function>4</Function>
+          <Format>swuint32</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>32</BitCount>
+          <Notes />
+          <Decimals>4</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>45e269ba8e1248d5b38084c4fb8f5121</Id>
+          <Name>Давление внутри НКТ, МПа</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>true</ReadOnly>
+          <Interval>0</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>9122</Address>
+          <Function>4</Function>
+          <Format>swuint32</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>32</BitCount>
+          <Notes />
+          <Decimals>4</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>4c48c61e0c27449aa8d3b1200868081c</Id>
+          <Name>Температура затруб, С</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>true</ReadOnly>
+          <Interval>0</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>9124</Address>
+          <Function>4</Function>
+          <Format>swuint32</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>32</BitCount>
+          <Notes />
+          <Decimals>4</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>ac4bf235bb1c42fc847888821addd72b</Id>
+          <Name>Температура внутри НКТ, С</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>true</ReadOnly>
+          <Interval>0</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>9126</Address>
+          <Function>4</Function>
+          <Format>swuint32</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>32</BitCount>
+          <Notes />
+          <Decimals>4</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>42380700658f4e91972823ca2461bc28</Id>
+          <Name>─</Name>
+          <Separator>true</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>true</ReadOnly>
+          <Interval>0</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>0</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>0</BitCount>
+          <Notes />
+          <Decimals>0</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>05d29d0a62fb44afbab0d744cb9b88c4</Id>
+          <Name>Вибрация Х, м/с2</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>true</ReadOnly>
+          <Interval>0</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>8229</Address>
+          <Function>4</Function>
+          <Format>uint</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>16</BitCount>
+          <Notes />
+          <Decimals>0</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>4350e05f82254ae8a65484daadbb16da</Id>
+          <Name>Вибрация Y, м/с2</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>true</ReadOnly>
+          <Interval>0</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>8230</Address>
+          <Function>4</Function>
+          <Format>uint</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>16</BitCount>
+          <Notes />
+          <Decimals>0</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>a6f5ee86cd604a0ba1b3f1088e6f5a6f</Id>
+          <Name>Вибрация Z, м/с2</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>true</ReadOnly>
+          <Interval>0</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>8231</Address>
+          <Function>4</Function>
+          <Format>uint</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>16</BitCount>
+          <Notes />
+          <Decimals>0</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>3d50f174051e4a65aaf0df6d277da897</Id>
+          <Name>─</Name>
+          <Separator>true</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>true</ReadOnly>
+          <Interval>0</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>0</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>0</BitCount>
+          <Notes />
+          <Decimals>0</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>ef800f49c40c41dba5c399f973a4dc2c</Id>
+          <Name>Множитель K (1)</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>false</ReadOnly>
+          <Interval>10000</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>41760</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>16</BitCount>
+          <Notes />
+          <Decimals>0</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>0822b6fa31cf48068cc8fb7ce468cc70</Id>
+          <Name>Порядок X (1) , 10^X</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>false</ReadOnly>
+          <Interval>10000</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>41761</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>16</BitCount>
+          <Notes />
+          <Decimals>0</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>168f2d618db7470e9dbd4caebf1d5dcd</Id>
+          <Name>─</Name>
+          <Separator>true</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>true</ReadOnly>
+          <Interval>0</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>0</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>0</BitCount>
+          <Notes />
+          <Decimals>0</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>c7a6dfee64384a388eab36d57bebdbf4</Id>
+          <Name>Множитель K (2)</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>false</ReadOnly>
+          <Interval>10000</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>41764</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>16</BitCount>
+          <Notes />
+          <Decimals>0</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>92d1f33d3b7a4203929647f6ee4c9e01</Id>
+          <Name>Порядок X (2) , 10^X</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>false</ReadOnly>
+          <Interval>10000</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>41765</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>16</BitCount>
+          <Notes />
+          <Decimals>0</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>1032b5a69d464c2ca5b7c9ea9270759a</Id>
+          <Name>─</Name>
+          <Separator>true</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>true</ReadOnly>
+          <Interval>0</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>0</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>0</BitCount>
+          <Notes />
+          <Decimals>0</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>694e94a8c2b84a56ab94dab442183de2</Id>
+          <Name>Номер коэффициента для пересчета Давление 1 [RAW FC03 @41888]</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>true</ReadOnly>
+          <Interval>10000</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning>RAW: исходное 16-битное слово; описание отсутствует или привязка параметра неполна. Масштаб и единицы не применяются. Исправьте привязку для инженерного значения. / Original 16-bit word; missing description or incomplete mapping. Scaling and units are not applied. Correct the mapping for an engineering value.</ImportWarning>
+          <SourceDefinition />
+          <Address>41888</Address>
+          <Function>3</Function>
+          <Format>hex</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>0</BitCount>
+          <Notes />
+          <Decimals>0</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>77a1521284774ddabe289417808f79c0</Id>
+          <Name>Резерв</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>false</ReadOnly>
+          <Interval>10000</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>41889</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>16</BitCount>
+          <Notes />
+          <Decimals>0</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>1fc90c71003c4ad09e431741b88e058d</Id>
+          <Name>Номер коэффициента для пересчета Давление 2</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>false</ReadOnly>
+          <Interval>10000</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>41890</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>16</BitCount>
+          <Notes />
+          <Decimals>0</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>de565646a703499a945e6f19732e3e99</Id>
+          <Name>Резерв</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>false</ReadOnly>
+          <Interval>10000</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>41891</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>16</BitCount>
+          <Notes />
+          <Decimals>0</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>1e5f253f3f754bc9a556cf8c83a9af37</Id>
+          <Name>Номер коэффициента для пересчета Температура 1</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>false</ReadOnly>
+          <Interval>10000</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>41892</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>16</BitCount>
+          <Notes />
+          <Decimals>0</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>a473a768c1464862a5d4df54da46e89a</Id>
+          <Name>Резерв</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>false</ReadOnly>
+          <Interval>10000</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>41893</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>16</BitCount>
+          <Notes />
+          <Decimals>0</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>ba9b82a464864cba8826d12c9b47b5d9</Id>
+          <Name>Номер коэффициента для пересчета Температура 2</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>false</ReadOnly>
+          <Interval>10000</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>41894</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>16</BitCount>
+          <Notes />
+          <Decimals>0</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>2ae18570ad704787b8fad31e84e4defb</Id>
+          <Name>Резерв</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>false</ReadOnly>
+          <Interval>10000</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>41895</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>16</BitCount>
+          <Notes />
+          <Decimals>0</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+      </Registers>
+    </Device>
+  </Devices>
+</RegisterMap>

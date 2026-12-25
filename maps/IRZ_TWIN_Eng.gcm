@@ -1,0 +1,526 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<RegisterMap>
+  <Version>3</Version>
+  <Language>ru</Language>
+  <Csv>
+    <Separator>Semicolon</Separator>
+    <PeriodMilliseconds>0</PeriodMilliseconds>
+  </Csv>
+  <Chronology>
+    <Mode>Periodic</Mode>
+    <PeriodMilliseconds>3000</PeriodMilliseconds>
+    <OnlyChanges>false</OnlyChanges>
+  </Chronology>
+  <Charts>
+    <Mode>Lines</Mode>
+    <SeparateScales>false</SeparateScales>
+    <WindowSeconds>300</WindowSeconds>
+    <PointLimit>600</PointLimit>
+    <AutoScale>true</AutoScale>
+    <Minimum>0</Minimum>
+    <Maximum>100</Maximum>
+    <Grid>true</Grid>
+    <Legend>true</Legend>
+    <LineWidth>2</LineWidth>
+  </Charts>
+  <Devices>
+    <Device>
+      <Id>68daa8c79145483db2683ff0e1f8e130</Id>
+      <Name>IRZ TWIN_Eng</Name>
+      <Port>COM1</Port>
+      <BaudRate>19200</BaudRate>
+      <DataBits>8</DataBits>
+      <Parity>None</Parity>
+      <StopBits>One</StopBits>
+      <Handshake>None</Handshake>
+      <RtsEnable>false</RtsEnable>
+      <DtrEnable>false</DtrEnable>
+      <Slave>15</Slave>
+      <Timeout>250</Timeout>
+      <Interval>1000</Interval>
+      <Enabled>true</Enabled>
+      <Highlight>-3380</Highlight>
+      <Registers>
+        <Register>
+          <Id>3cb0102c0df040788671398088f58da2</Id>
+          <Name>Insulation resistance</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>true</ReadOnly>
+          <Interval>2000</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>1536</Address>
+          <Function>4</Function>
+          <Format>uint</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>16</BitCount>
+          <Notes />
+          <Decimals>0</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit>kOhm</Unit>
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>836544099f534c54b6e2bcb041249d9f</Id>
+          <Name>Status word</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>true</ReadOnly>
+          <Interval>2000</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>1537</Address>
+          <Function>4</Function>
+          <Format>bin</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>16</BitCount>
+          <Notes />
+          <Decimals>0</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>240d6e6f20d241a497c71c8194a3b20d</Id>
+          <Name>Relay status</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>true</ReadOnly>
+          <Interval>0</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>1537</Address>
+          <Function>4</Function>
+          <Format>bin</Format>
+          <BitOffset>10</BitOffset>
+          <BitCount>1</BitCount>
+          <Notes />
+          <Decimals>0</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>c96b7065f7b24ef2a06b1a01c4236847</Id>
+          <Name>No signal from BP</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>true</ReadOnly>
+          <Interval>0</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>1537</Address>
+          <Function>4</Function>
+          <Format>bin</Format>
+          <BitOffset>11</BitOffset>
+          <BitCount>1</BitCount>
+          <Notes />
+          <Decimals>0</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>c392bdee4efc4bb1afa4250d95ee2c07</Id>
+          <Name>Zero voltage TMPN &gt; 150V</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>true</ReadOnly>
+          <Interval>0</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>1537</Address>
+          <Function>4</Function>
+          <Format>bin</Format>
+          <BitOffset>12</BitOffset>
+          <BitCount>1</BitCount>
+          <Notes />
+          <Decimals>0</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>9c6db0b9292248d9a78e3d584054a3ec</Id>
+          <Name>No power supply 220V</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>true</ReadOnly>
+          <Interval>0</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>1537</Address>
+          <Function>4</Function>
+          <Format>bin</Format>
+          <BitOffset>13</BitOffset>
+          <BitCount>1</BitCount>
+          <Notes />
+          <Decimals>0</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>95a622373afa4fc5b62ec5521a747cc9</Id>
+          <Name>Frame type</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>true</ReadOnly>
+          <Interval>2000</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>1538</Address>
+          <Function>4</Function>
+          <Format>uint</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>8</BitCount>
+          <Notes />
+          <Decimals>0</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>ac8fa049e09b431790fe179adb12ee41</Id>
+          <Name>Leakage current</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>true</ReadOnly>
+          <Interval>2000</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>1539</Address>
+          <Function>4</Function>
+          <Format>uint</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>16</BitCount>
+          <Notes />
+          <Decimals>3</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit>mA</Unit>
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>a2b0c298bc4e417ba59cac3041e82258</Id>
+          <Name>Vibration XY</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>true</ReadOnly>
+          <Interval>2000</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>1541</Address>
+          <Function>4</Function>
+          <Format>uint</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>16</BitCount>
+          <Notes />
+          <Decimals>1</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit>m/s2</Unit>
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>b89441c4e64048fcb42d9bbf2c326266</Id>
+          <Name>Intake temperature</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>true</ReadOnly>
+          <Interval>2000</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>1544</Address>
+          <Function>4</Function>
+          <Format>uint</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>16</BitCount>
+          <Notes />
+          <Decimals>2</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit>°C</Unit>
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>5b05d2f5704b44cda36b4220b3692ae0</Id>
+          <Name>Motor winding temperature</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>true</ReadOnly>
+          <Interval>2000</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>1545</Address>
+          <Function>4</Function>
+          <Format>uint</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>16</BitCount>
+          <Notes />
+          <Decimals>2</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit>°C</Unit>
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>e6b36431e64647b3af8e4e56c595f51a</Id>
+          <Name>Intake pressure</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>true</ReadOnly>
+          <Interval>2000</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>1546</Address>
+          <Function>4</Function>
+          <Format>uint</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>16</BitCount>
+          <Notes />
+          <Decimals>2</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit>kp/cm2</Unit>
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>1fb0aa53558a4a8c96811c7d18c8c998</Id>
+          <Name>Discharge pressure</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>true</ReadOnly>
+          <Interval>2000</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>1578</Address>
+          <Function>4</Function>
+          <Format>uint</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>16</BitCount>
+          <Notes />
+          <Decimals>2</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit>kp/cm2</Unit>
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>4952a12f7a8b46f89701b6c0de47e0be</Id>
+          <Name>Serial number BP</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>true</ReadOnly>
+          <Interval>2000</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells>
+            <RegisterCell>
+              <Function>4</Function>
+              <Address>1568</Address>
+              <SourceBit>0</SourceBit>
+              <TargetBit>0</TargetBit>
+              <Bits>16</Bits>
+            </RegisterCell>
+            <RegisterCell>
+              <Function>4</Function>
+              <Address>1570</Address>
+              <SourceBit>0</SourceBit>
+              <TargetBit>16</TargetBit>
+              <Bits>16</Bits>
+            </RegisterCell>
+          </Cells>
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>1568</Address>
+          <Function>4</Function>
+          <Format>swuint32</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>32</BitCount>
+          <Notes />
+          <Decimals>0</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>7c197d70e1c5478bb0e46669edec59d3</Id>
+          <Name>Software version</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>true</ReadOnly>
+          <Interval>2000</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>1569</Address>
+          <Function>4</Function>
+          <Format>uint</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>16</BitCount>
+          <Notes />
+          <Decimals>0</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+        <Register>
+          <Id>ed13efb9b80443c5aaa7555b4c7af0ce</Id>
+          <Name>Transmitting unit BP</Name>
+          <Separator>false</Separator>
+          <Enabled>true</Enabled>
+          <ReadOnly>false</ReadOnly>
+          <Interval>2000</Interval>
+          <WordCount>0</WordCount>
+          <SwapWords>false</SwapWords>
+          <Cells />
+          <Labels />
+          <ImportWarning />
+          <SourceDefinition />
+          <Address>2066</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <BitOffset>0</BitOffset>
+          <BitCount>16</BitCount>
+          <Notes />
+          <Decimals>0</Decimals>
+          <Gain>1</Gain>
+          <Offset>0</Offset>
+          <Unit />
+          <Bold>false</Bold>
+          <Italic>false</Italic>
+          <Plot>false</Plot>
+          <Foreground>-14668736</Foreground>
+          <Background>-1</Background>
+        </Register>
+      </Registers>
+    </Device>
+  </Devices>
+</RegisterMap>

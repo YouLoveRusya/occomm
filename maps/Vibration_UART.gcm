@@ -1,0 +1,442 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<RegisterMap>
+  <Version>3</Version>
+  <Language>ru</Language>
+  <Devices>
+    <Device>
+      <Id>09180fb14519518c9b0bc5f5447fdd13</Id>
+      <Name>Датчик вибрации UART</Name>
+      <Port>COM1</Port>
+      <BaudRate>19200</BaudRate>
+      <DataBits>8</DataBits>
+      <Parity>None</Parity>
+      <StopBits>One</StopBits>
+      <Slave>1</Slave>
+      <Timeout>1000</Timeout>
+      <Interval>500</Interval>
+      <Enabled>true</Enabled>
+      <Registers>
+        <Register>
+          <Id>15c95ba237515625b7f2a29dc73445c4</Id>
+          <Name>X</Name>
+          <Enabled>true</Enabled>
+          <Address>32</Address>
+          <Function>4</Function>
+          <Format>uint</Format>
+          <Decimals>1</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>9261bbe5acfe5678b70e6e703c14e849</Id>
+          <Name>Y</Name>
+          <Enabled>true</Enabled>
+          <Address>33</Address>
+          <Function>4</Function>
+          <Format>uint</Format>
+          <Decimals>1</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>fb65b9f77804594cb161a4699e9601f1</Id>
+          <Name>Z</Name>
+          <Enabled>true</Enabled>
+          <Address>34</Address>
+          <Function>4</Function>
+          <Format>uint</Format>
+          <Decimals>1</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>96ccf35f109e54d9b865ab2147d94a4f</Id>
+          <Name>Xg</Name>
+          <Enabled>true</Enabled>
+          <Address>262</Address>
+          <Function>4</Function>
+          <Format>float</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>8613e2b018ab572c9af0781109fa370f</Id>
+          <Name>Yg</Name>
+          <Enabled>true</Enabled>
+          <Address>264</Address>
+          <Function>4</Function>
+          <Format>float</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>6b202412b1f45c3abf5bb48f6d7c4b6a</Id>
+          <Name>Zg</Name>
+          <Enabled>true</Enabled>
+          <Address>266</Address>
+          <Function>4</Function>
+          <Format>float</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>a3a18040b7e551d6a190f325e7c9ee59</Id>
+          <Name>Temp</Name>
+          <Enabled>true</Enabled>
+          <Address>268</Address>
+          <Function>4</Function>
+          <Format>float</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>269c3c8e7ad85842b1cf0cc7fe62e41d</Id>
+          <Name>CoefAlfa</Name>
+          <Enabled>false</Enabled>
+          <Address>68</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <Decimals>2</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>ec18cb1685c25240804ab01a1d6da494</Id>
+          <Name>AD</Name>
+          <Enabled>false</Enabled>
+          <Address>48</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>150c464cfdbe5f4b9ba5419a2733cbab</Id>
+          <Name>MST</Name>
+          <Enabled>false</Enabled>
+          <Address>49</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>e7ef701f299552969f5c47d861ce1224</Id>
+          <Name>PARTID</Name>
+          <Enabled>false</Enabled>
+          <Address>50</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>2758e7621ab55ab080f16acb67e2cbb1</Id>
+          <Name>REVID</Name>
+          <Enabled>false</Enabled>
+          <Address>51</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>2559d12ea4ae5a17a1b7684ec5eb56ec</Id>
+          <Name>STATUS</Name>
+          <Enabled>false</Enabled>
+          <Address>52</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>d8e59c54eb65586bb0dbcf7db3604bb0</Id>
+          <Name>FIFOEnt</Name>
+          <Enabled>false</Enabled>
+          <Address>53</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>82441747c20c510d93fc5a64f42ef54c</Id>
+          <Name>ACT_EN</Name>
+          <Enabled>false</Enabled>
+          <Address>57</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>1be8479f744a5fe9bac5deb9e6adeee3</Id>
+          <Name>ACT_TH</Name>
+          <Enabled>false</Enabled>
+          <Address>58</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>454d69cb00165a709a3ddcfa7f11d59a</Id>
+          <Name>ACTCount</Name>
+          <Enabled>false</Enabled>
+          <Address>59</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>4708cfb4d48d5cf5934427a37f63404b</Id>
+          <Name>FILTER</Name>
+          <Enabled>false</Enabled>
+          <Address>60</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>ec69eed50bc1566988a5413922be71b7</Id>
+          <Name>FIFOSamp</Name>
+          <Enabled>false</Enabled>
+          <Address>61</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>16fe3c6a72fb51408ede0c7f59c5b5de</Id>
+          <Name>INTMap</Name>
+          <Enabled>false</Enabled>
+          <Address>62</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>0533b2bf908c5b039b9c081ed6fab8bf</Id>
+          <Name>SYNC</Name>
+          <Enabled>false</Enabled>
+          <Address>63</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>52200bfa199f59bd88ad621a7c5b7ed7</Id>
+          <Name>RANGE</Name>
+          <Enabled>false</Enabled>
+          <Address>64</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>623b15e96b26523f9607c2caaaea817c</Id>
+          <Name>POWER</Name>
+          <Enabled>false</Enabled>
+          <Address>65</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>ccc666b24eef5de2905e5e9e3406ee16</Id>
+          <Name>SelfTest</Name>
+          <Enabled>false</Enabled>
+          <Address>66</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>ba54166df9e65be8823b7e4f5df40dff</Id>
+          <Name>RESET</Name>
+          <Enabled>false</Enabled>
+          <Address>67</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>4353c71da33a5287bcc36de095af9d12</Id>
+          <Name>Internal Offset X</Name>
+          <Enabled>false</Enabled>
+          <Address>54</Address>
+          <Function>3</Function>
+          <Format>int</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>2eb6092207f9518a85937b50c5f53c02</Id>
+          <Name>Internal Offset Y</Name>
+          <Enabled>false</Enabled>
+          <Address>55</Address>
+          <Function>3</Function>
+          <Format>int</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>2ff33c5b5d57509c9d2bc91e12adf61e</Id>
+          <Name>Internal Offset Z</Name>
+          <Enabled>false</Enabled>
+          <Address>56</Address>
+          <Function>3</Function>
+          <Format>int</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>717f61dc812253d38301dd2b7c96f366</Id>
+          <Name>Offset X</Name>
+          <Enabled>false</Enabled>
+          <Address>32</Address>
+          <Function>3</Function>
+          <Format>int</Format>
+          <Decimals>2</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>5fc58f48e58e527193ab40fa8061db42</Id>
+          <Name>Coef X</Name>
+          <Enabled>false</Enabled>
+          <Address>33</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <Decimals>2</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>e4896decea21528b87d0210941154836</Id>
+          <Name>Offset Y</Name>
+          <Enabled>false</Enabled>
+          <Address>34</Address>
+          <Function>3</Function>
+          <Format>int</Format>
+          <Decimals>2</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>26e92bd820a75798806cabd7db2ddfab</Id>
+          <Name>Coef Y</Name>
+          <Enabled>false</Enabled>
+          <Address>35</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <Decimals>2</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>37f4fa30704e5a3d86e160905f64f185</Id>
+          <Name>Offset Z</Name>
+          <Enabled>false</Enabled>
+          <Address>36</Address>
+          <Function>3</Function>
+          <Format>int</Format>
+          <Decimals>2</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>b25747505464569cb348dbe6fdb50bed</Id>
+          <Name>Coef Z</Name>
+          <Enabled>false</Enabled>
+          <Address>37</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <Decimals>2</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+        <Register>
+          <Id>3c75a76a5ec15c1da72d8c227cfcb236</Id>
+          <Name>Type</Name>
+          <Enabled>false</Enabled>
+          <Address>69</Address>
+          <Function>3</Function>
+          <Format>uint</Format>
+          <Decimals>0</Decimals>
+          <Purpose>Parameter</Purpose>
+          <Notes />
+          <SourceDefinition />
+        </Register>
+      </Registers>
+    </Device>
+  </Devices>
+</RegisterMap>
