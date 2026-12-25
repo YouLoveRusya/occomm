@@ -1,1 +1,4 @@
 *.gcm -text
+*.signed -text
+maps/index.json -text
+*.apk binary
